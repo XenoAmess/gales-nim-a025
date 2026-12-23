@@ -1,0 +1,93 @@
+version: v0.4
+project:
+  name: Depth and area bounds for Gale’s Nim
+  description: In Gale’s Nim with a variable stopping threshold, adding two heaps
+    of size two can preserve both the legal height-labelled paths up to a chosen depth
+    and every value on them. For larger heaps of sizes five and eight and surplus
+    Q at least three, the least uniform onset in the stopping threshold is Q plus
+    the depth. Even at depth zero the uniform allowance for arbitrary shapes grows
+    linearly in their excess area.
+  authors:
+  - Jin Xu
+  license: MIT
+  responsible_maintainers:
+  - Jin Xu
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C70
+sources:
+- title: Sharp periodic window bounds for symmetric mex sequences and an application
+    to Gale's Nim
+  type: article
+  id: 10.5281/zenodo.25568313
+  location: https://doi.org/10.5281/zenodo.25568313
+  relationship: background
+  authors:
+  - Jin Xu
+  note: The paper gives the definitions and proofs of the depth and area bounds formalized
+    here.
+status:
+  scope: Two foundational obligations and five threshold results are compared. Large
+    heaps are encoded by their excesses over two. The positive-depth allowance is
+    an integer, while the root allowance is a natural number. The other parts of the
+    paper are outside this snapshot.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT-6
+    framework: OpenAI Codex
+    tool_setup: AI agents assisted proof development, the Lean module migration, and
+      assembly of the Comparator project. The development also uses Lean and Mathlib
+      tactics.
+  notes: The research program and scope were set by the author. The declaration and
+    axiom checks are automated.
+fidelity:
+  divergences: The removal bounds are stated for an arbitrary even removal satisfying
+    the respective explicit room condition.
+review:
+  status: mechanically verified locally
+  notes: The local Lean default kernel, NanoDa and con-ron checked the Solution export.
+    Challenge contains only specifications and their prerequisites.
+alignment:
+  namespace: GalesNim.Threshold
+  statements:
+  - source: Existence of a mex candidate
+    lean: GalesNim.Threshold.mex_range_nonempty
+    module: Solution
+    status: proved
+  - source: Termination by total heap size
+    lean: GalesNim.Threshold.reductions_sum_lt
+    module: Solution
+    status: proved
+  - source: Depth bound for even removal
+    lean: GalesNim.Threshold.Dam.remove_depth
+    module: Solution
+    status: proved
+  - source: Refined depth bound for even removal
+    lean: GalesNim.Threshold.Dam.remove_depth_star
+    module: Solution
+    status: proved
+  - source: Exact onset for large heaps five and eight
+    lean: GalesNim.Threshold.Dam.sharp_depth
+    module: Solution
+    status: proved
+  - source: Cost at positive depth
+    lean: GalesNim.Threshold.Dam.area_cost
+    module: Solution
+    status: proved
+  - source: Cost for the root value
+    lean: GalesNim.Threshold.Dam.root_area_cost
+    module: Solution
+    status: proved

@@ -1,0 +1,18 @@
+name = "GalesNimModern"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "GalesNimModern"
+srcDir = "math"
+roots = ["GalesNimDamArea", "GalesNimDamBase", "GalesNimDamCap", "GalesNimDamDepth", "GalesNimDamFringe", "GalesNimDamMenu", "GalesNimDamObs", "GalesNimDamPaired", "GalesNimDamRoot", "GalesNimDamRootArea", "GalesNimDamSharp", "GalesNimDamSharpValues", "GalesNimLayerPeriod", "GalesNimThresholdBoundaryBox", "GalesNimThresholdBoundaryBudget", "GalesNimThresholdBoundaryCheckE", "GalesNimThresholdBoundaryCheckO", "GalesNimThresholdBoundaryCheckR3", "GalesNimThresholdBoundaryCheckR5", "GalesNimThresholdBoundaryClass", "GalesNimThresholdBoundaryCode", "GalesNimThresholdBoundaryCompare", "GalesNimThresholdBoundaryCone", "GalesNimThresholdBoundaryCut", "GalesNimThresholdBoundaryDichotomy", "GalesNimThresholdBoundaryFinite", "GalesNimThresholdBoundaryFront", "GalesNimThresholdBoundaryGrid", "GalesNimThresholdBoundaryHigh", "GalesNimThresholdBoundaryMenu", "GalesNimThresholdBoundaryNear", "GalesNimThresholdBoundaryNeighbor", "GalesNimThresholdBoundaryOne", "GalesNimThresholdBoundaryOneCut", "GalesNimThresholdBoundaryOrdinary", "GalesNimThresholdBoundaryPad", "GalesNimThresholdBoundaryPet", "GalesNimThresholdBoundaryRepeat", "GalesNimThresholdBoundaryReply", "GalesNimThresholdBoundarySeedData", "GalesNimThresholdBoundarySeedProof", "GalesNimThresholdBoundarySeedValidation", "GalesNimThresholdBoundarySlack", "GalesNimThresholdBoundarySmall", "GalesNimThresholdBoundarySound", "GalesNimThresholdBoundaryStrip", "GalesNimThresholdBoundarySwap", "GalesNimThresholdBoundaryTail", "GalesNimThresholdBoundaryUnits", "GalesNimThresholdBoundaryValue", "GalesNimThresholdBoundaryWitness", "GalesNimThresholdCompression", "GalesNimThresholdCutEquivalence", "GalesNimThresholdExactCut", "GalesNimThresholdGame", "GalesNimThresholdHalfWeight", "GalesNimThresholdHardMoves", "GalesNimThresholdHighCone", "GalesNimThresholdHighXor", "GalesNimThresholdMateMove", "GalesNimThresholdMemoInterface", "GalesNimThresholdMex", "GalesNimThresholdMexParity", "GalesNimThresholdNearPadding", "GalesNimThresholdOddSquare", "GalesNimThresholdOneNonunitRow", "GalesNimThresholdOptimalCut", "GalesNimThresholdPadding", "GalesNimThresholdPairRegion", "GalesNimThresholdPairXor", "GalesNimThresholdPrefixMotion", "GalesNimThresholdPureUnitRows", "GalesNimThresholdSectionBoundary", "GalesNimThresholdSeedCores", "GalesNimThresholdSeedData", "GalesNimThresholdSeedProof", "GalesNimThresholdSeedValidation", "GalesNimThresholdSymmetry", "GalesNimThresholdTwosAll", "GalesNimThresholdTwosData", "GalesNimThresholdTwosMenu", "GalesNimThresholdTwosPilot", "GalesNimThresholdUnitParity"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

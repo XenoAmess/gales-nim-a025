@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GalesNim.Threshold.mex_range_nonempty",
+    "GalesNim.Threshold.reductions_sum_lt",
+    "GalesNim.Threshold.Dam.remove_depth",
+    "GalesNim.Threshold.Dam.remove_depth_star",
+    "GalesNim.Threshold.Dam.sharp_depth",
+    "GalesNim.Threshold.Dam.area_cost",
+    "GalesNim.Threshold.Dam.root_area_cost"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
