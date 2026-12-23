@@ -26,7 +26,7 @@ sources:
   type: article
   id: 10.5281/zenodo.25568313
   location: https://doi.org/10.5281/zenodo.25568313
-  relationship: background
+  relationship: formalizes
   authors:
   - Jin Xu
   note: The paper gives the definitions and proofs of the depth and area bounds formalized
